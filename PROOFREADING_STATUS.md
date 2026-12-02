@@ -4,6 +4,12 @@ Last updated: 2026-11-28
 
 ## Latest archive checkpoint — November 28, 2026
 
+- Day 1738, “The doors are closing” (`2026-11-27`) was proofread on December 2, 2026. Corrections were limited to grammar, punctuation, consistency and clarity; the author's voice, argument, factual claims, links and media embeds were preserved. No independent fact-check or source-link audit was performed.
+- The entry's structural checks remain: 272 dated entries and 272 H2 post headings; Day 1737 immediately precedes Day 1738; the entry is at EOF; final newline is present.
+- Annual-file structural QC and Markdown normalization are complete for all eight files, `2019.md`–`2026.md`. The cross-file audit recorded 1,502 entries before this append; Day 1738 brings the total to 1,503.
+- The remaining archive-wide work is a separate link/image integrity audit, plus investigation of legacy footnote-anchor/link rendering. Do not make a global footnote rewrite until the GitHub rendering convention is established.
+- Commit: `32014ac53014e8c984a11c04799a5d906b7cb275` — Proofread Day 1738 in 2026 archive.
+
 - Appended **Day 1738, “The doors are closing”** to the end of `2026.md`, dated `2026-11-27`.
 - The entry follows the normalized annual-file structure: H2 post title, ISO date, italic Day metadata, image embeds, converted video/audio embeds, body text, and post-ending separator.
 - The supplied prose was preserved. The relative Substack label “20 hours ago” was not carried over; the archive uses calendar dates. The two image variants were retained as clickable image embeds. The YouTube and SoundCloud players were represented as links, consistent with the archive's Markdown format.
