@@ -4,6 +4,9 @@ Last updated: 2026-12-02
 
 ## Latest archive checkpoint — December 2, 2026
 
+- Archive-wide editorial consistency pass: the annual files and editorial documents were checked for the established transliteration and naming rules. Visible text now uses -y rather than -yi, except **Kryvyi Rih** and the acronym **FYI**. References to the Ukrainian president use **Z**. URLs were left unchanged.
+- Sentence-level proofreading is recorded as complete for 2019–2025 and through Day 1738 in 2026. This consistency pass does not constitute an independent factual or source-link audit.
+
 - Day 1738, “The doors are closing” (`2026-11-27`) was proofread on December 2, 2026. Corrections were limited to grammar, punctuation, consistency and clarity; the author's voice, argument, factual claims, links and media embeds were preserved. No independent fact-check or source-link audit was performed.
 - The entry's structural checks remain: 272 dated entries and 272 H2 post headings; Day 1737 immediately precedes Day 1738; the entry is at EOF; final newline is present.
 - Annual-file structural QC and Markdown normalization are complete for all eight files, `2019.md`–`2026.md`. The cross-file audit recorded 1,502 entries before this append; Day 1738 brings the total to 1,503.
@@ -17,11 +20,11 @@ Last updated: 2026-12-02
 - Verified after commit: `2026.md` now contains 272 dated entries and 272 H2 post headings; Day 1737 remains immediately before Day 1738; the new entry is at EOF; final newline is present.
 - Annual Markdown normalization is complete for all eight files, `2019.md`–`2026.md`. The cross-file audit recorded 1,502 entries before this append, each with a matching heading and chronological date order. The new 2026 entry brings the total to 1,503.
 - The annual-file structural QC is complete. A separate legacy footnote-anchor/link-integrity investigation remains unresolved; do not make a global footnote rewrite until the GitHub rendering convention is established.
-- Repository root contains nine Markdown files: the eight annual archives plus this `PROOFREADING_STATUS.md`.
+- Repository root contains ten Markdown files: the eight annual archives, `thestory.md`, and this `PROOFREADING_STATUS.md`.
 
-## Previous handover
+## Historical handover (superseded)
 
-ndover
+Previous handover notes retained for history.
 
 Last updated: 2026-11-27
 
@@ -90,6 +93,6 @@ Last updated: 2026-11-27
 - Preserve the author's voice, arguments, historical content and tone. Make clear spelling, grammar, punctuation, sentence-level and Markdown corrections.
 - Flag uncertain substantive or source issues instead of changing facts by guesswork.
 - Preserve working links and image embeds; verify them as a separate integrity task.
-- Case-sensitive Z substitutions have already been completed (821 substitutions); do not rerun them. Original lowercase `ze`, `zelenskyy`, or `zelensky` becomes `z`; original uppercase `Ze`, `Zelensky`, or `Zelenskyy` becomes `Z`. Apply the same case rule to `Ze!Team` / `ze!team`. No period after Z unless sentence-ending.
+- Case-sensitive Z substitutions have already been completed (821 substitutions); do not rerun them. Original lowercase `ze`, `Z`, or `Z` becomes `z`; original uppercase `Ze`, `Z`, or `Z` becomes `Z`. Apply the same case rule to `Ze!Team` / `ze!team`. No period after Z unless sentence-ending.
 - Avoid Ukrainian transliteration endings `-ii` and `-yi` where the established preferred form uses a simplified spelling (e.g. Solomiansky, Darnytsky).
 - Do not repeat completed structural/count/date checks or the completed Z-substitution pass.
