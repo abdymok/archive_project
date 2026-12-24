@@ -20,7 +20,7 @@ Last updated: 2026-12-24
 
 ---
 
-
+## Previous checkpoint — December 2, 2026
 
 - Archive-wide editorial consistency pass: the annual files and editorial documents were checked for the established transliteration and naming rules. Visible text now uses -y rather than -yi, except **Kryvyi Rih** and the acronym **FYI**. References to the Ukrainian president use **Z**. URLs were left unchanged.
 - Sentence-level proofreading is recorded as complete for 2019–2025 and through Day 1738 in 2026. This consistency pass does not constitute an independent factual or source-link audit.
