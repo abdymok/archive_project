@@ -132,3 +132,5 @@ Last updated: 2026-11-27
 - Began the 2024 integrity inventory. A balanced-parenthesis Markdown destination scan found 1,204 ordinary link occurrences (1,045 distinct destinations) and 979 image embeds (975 distinct image URLs).
 - Four distinct 2024 image URLs still use the legacy `bucketeer-…s3.amazonaws.com` host. These are the same two objects also present in 2023 (the 256×256 and 250×250 PNGs) plus two additional objects (the 1220×839 PNG and 667×261 PNG). They remain unchanged pending status checks on the corresponding modern-host objects.
 - This is an inventory checkpoint only. No 2024 links or images have been modified or verified in this pass; the external link audit and image status checks remain outstanding.
+
+- For resumption: the eight remaining 2023 legacy-host occurrences are on lines 62, 86, 111, 769, 847, 1665, 1671, 2534, 4916 and 5682 (ten occurrences across eight distinct URLs; repeated logo/avatar embeds account for the extra occurrences). The four 2024 legacy-host occurrences are on lines 2007, 3344, 5455, 9601 and 11743 (five occurrences across four distinct URLs).
