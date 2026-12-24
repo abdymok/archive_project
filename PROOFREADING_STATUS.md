@@ -10,10 +10,7 @@ Last updated: 2026-12-24
 - All 22 additions received sentence-level proofreading and Markdown normalization: spelling, grammar, punctuation, clarity, encoding, heading hierarchy, dates, Day metadata, image captions, lists, quotations, links, media references and post separators. The author's voice, argument and factual claims were preserved.
 - The Day 1741 entry contained duplicated wording around the audio clips. The duplicate introduction was consolidated, clear typos were corrected, and all three audio links were retained. The two supplementary posts were retained rather than discarded because their Day numbering is irregular.
 - Media preserved from the export: 40 image embeds, three SoundCloud links, two YouTube links and one Instagram post link. Day 1743 contains a native video placeholder but the export supplies no media URL; the archive notes that the original 40-second clip is not included in the export.
-- Author review items left unchanged:
-  - Day 1750: an image caption is dated December 7, 2027, although the post is dated December 8, 2026.
-  - Day 1763: an image caption is dated December 31, 2026, although the post is dated December 21.
-  - Day 1759: the phrase “hundreds of hundreds of humans” is unusual; its intended wording is unclear.
+- Author review: the author has confirmed that no video URL is needed for Day 1743 and that the image-caption dates in Days 1750 and 1763 need no correction. The phrase “hundreds of hundreds of humans” in Day 1759 is intentional and has been retained verbatim. No further action is required on these points.
 - This was an editorial and normalization pass, not a factual or source-link audit. Links and image URLs were retained but not independently tested. The archive-wide link/image integrity audit and legacy footnote-rendering investigation remain outstanding.
 - The eight annual archives are now sentence-level proofread through the available source material: 2019–2025 complete; 2026 through December 24. The annual files contain 1,525 dated entries in total.
 - Commit: `26324bbd03ff34d5d72866d8b448c81fa41ca199` — Append and proof 22 late-2026 Substack entries.
