@@ -125,3 +125,10 @@ Last updated: 2026-11-27
 - Case-sensitive Z substitutions have already been completed (821 substitutions); do not rerun them. Original lowercase `ze`, `Z`, or `Z` becomes `z`; original uppercase `Ze`, `Z`, or `Z` becomes `Z`. Apply the same case rule to `Ze!Team` / `ze!team`. No period after Z unless sentence-ending.
 - Avoid Ukrainian transliteration endings `-ii` and `-yi` where the established preferred form uses a simplified spelling (e.g. Solomiansky, Darnytsky).
 - Do not repeat completed structural/count/date checks or the completed Z-substitution pass.
+
+## 2023–2024 link and image integrity audit — December 24 checkpoint
+
+- Resumed the 2023 image check. The eight remaining legacy-host image URLs are unchanged. Lytical reports its daily allowance of 50 checks has been used; the web reader cannot inspect binary image URLs, and the runtime cannot resolve external hosts. No replacement was guessed or applied. Recheck these eight corresponding `substack-post-media.s3.amazonaws.com` objects after the checker quota resets.
+- Began the 2024 integrity inventory. A balanced-parenthesis Markdown destination scan found 1,204 ordinary link occurrences (1,045 distinct destinations) and 979 image embeds (975 distinct image URLs).
+- Four distinct 2024 image URLs still use the legacy `bucketeer-…s3.amazonaws.com` host. These are the same two objects also present in 2023 (the 256×256 and 250×250 PNGs) plus two additional objects (the 1220×839 PNG and 667×261 PNG). They remain unchanged pending status checks on the corresponding modern-host objects.
+- This is an inventory checkpoint only. No 2024 links or images have been modified or verified in this pass; the external link audit and image status checks remain outstanding.
