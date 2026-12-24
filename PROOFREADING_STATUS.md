@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-24
 
-## Latest archive checkpoint — December 2, 2026
+## Latest archive checkpoint — December 24, 2026
 
 - Archive-wide editorial consistency pass: the annual files and editorial documents were checked for the established transliteration and naming rules. Visible text now uses -y rather than -yi, except **Kryvyi Rih** and the acronym **FYI**. References to the Ukrainian president use **Z**. URLs were left unchanged.
 - Sentence-level proofreading is complete for 2019–2025 and for all published entries in `2026.md` through December 24, 2026 (latest entry: Day 1765). Days 1–1738 were not re-proofread in this session; the new entries after the November 27 checkpoint were reviewed and corrected. This does not constitute an independent factual or source-link audit.
@@ -10,7 +10,7 @@ Last updated: 2026-12-24
 - Day 1738, “The doors are closing” (`2026-11-27`) was proofread on December 2, 2026. Corrections were limited to grammar, punctuation, consistency and clarity; the author's voice, argument, factual claims, links and media embeds were preserved. No independent fact-check or source-link audit was performed.
 - The entry's structural checks remain: 272 dated entries and 272 H2 post headings; Day 1737 immediately precedes Day 1738; the entry is at EOF; final newline is present.
 - Annual-file structural QC and Markdown normalization are complete for all eight files, `2019.md`–`2026.md`. The cross-file audit recorded 1,502 entries before this append; Day 1738 brings the total to 1,503.
-- The remaining archive-wide work is a separate link/image integrity audit, plus investigation of legacy footnote-anchor/link rendering. Do not make a global footnote rewrite until the GitHub rendering convention is established.
+- The legacy footnote apparatus and endnote sections were removed from the annual archive Markdown files on December 24, 2026; ordinary hyperlinks in retained post text were preserved. Commit: `2b5caf1271fb9d692be6eadb222389c52d14426b`. The remaining archive-wide work is a separate link/image integrity audit.
 - Commit: `32014ac53014e8c984a11c04799a5d906b7cb275` — Proofread Day 1738 in 2026 archive.
 
 - Appended **Day 1738, “The doors are closing”** to the end of `2026.md`, dated `2026-11-27`.
@@ -93,7 +93,7 @@ Last updated: 2026-11-27
 
 ## Next work
 
-1. Continue sentence-level proofreading in `2025.md` from January 1, then `2026.md`, inspecting each file's actual contents and commits before editing. Do not repeat the completed 2024 pass.
+1. Sentence-level proofreading is complete for all annual files through the latest published entry in `2026.md` (December 24, 2026). Do not repeat completed proofreading.
 2. Record each checkpoint in its own GitHub commit, with the next starting date in the commit message.
 3. Update this handover after each meaningful checkpoint so work is not repeated.
 4. Complete link and image integrity checks for `2022.md`, `2023.md`, `2024.md`, `2025.md` and `2026.md`.
