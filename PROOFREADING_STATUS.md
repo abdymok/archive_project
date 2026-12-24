@@ -1,8 +1,23 @@
 # Archive proofreading handover
 
-Last updated: 2026-12-02
+Last updated: 2026-12-24
 
-## Latest archive checkpoint — December 2, 2026
+## Latest archive checkpoint — December 24, 2026
+
+- The December 24 Substack export was reconciled against the current `2026.md`, which ended at Day 1738 (`2026-11-27`).
+- Extracted 22 published 2026 posts not already present in the archive, dated November 30–December 24. The additions include the supplementary Day 1744ish and Day 1753ish posts. They were appended in chronological order.
+- `2026.md` now contains 294 dated entries and 294 H2 post headings. Its post-count line has been updated from 272 to 294. The file runs through Day 1766 (`2026-12-24`).
+- All 22 additions received sentence-level proofreading and Markdown normalization: spelling, grammar, punctuation, clarity, encoding, heading hierarchy, dates, Day metadata, image captions, lists, quotations, links, media references and post separators. The author's voice, argument and factual claims were preserved.
+- The Day 1741 entry contained duplicated wording around the audio clips. The duplicate introduction was consolidated, clear typos were corrected, and all three audio links were retained. The two supplementary posts were retained rather than discarded because their Day numbering is irregular.
+- Media preserved from the export: 40 image embeds, three SoundCloud links, two YouTube links and one Instagram post link. Day 1743 contains a native video placeholder but the export supplies no media URL; the archive notes that the original 40-second clip is not included in the export.
+- Author review: the author has confirmed that no video URL is needed for Day 1743 and that the image-caption dates in Days 1750 and 1763 need no correction. The phrase “hundreds of hundreds of humans” in Day 1759 is intentional and has been retained verbatim. No further action is required on these points.
+- This was an editorial and normalization pass, not a factual or source-link audit. Links and image URLs were retained but not independently tested. The archive-wide link/image integrity audit and legacy footnote-rendering investigation remain outstanding.
+- The eight annual archives are now sentence-level proofread through the available source material: 2019–2025 complete; 2026 through December 24. The annual files contain 1,525 dated entries in total.
+- Commit: `26324bbd03ff34d5d72866d8b448c81fa41ca199` — Append and proof 22 late-2026 Substack entries.
+
+---
+
+## Previous checkpoint — December 2, 2026
 
 - Archive-wide editorial consistency pass: the annual files and editorial documents were checked for the established transliteration and naming rules. Visible text now uses -y rather than -yi, except **Kryvyi Rih** and the acronym **FYI**. References to the Ukrainian president use **Z**. URLs were left unchanged.
 - Sentence-level proofreading is recorded as complete for 2019–2025 and through Day 1738 in 2026. This consistency pass does not constitute an independent factual or source-link audit.
