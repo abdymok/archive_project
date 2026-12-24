@@ -1,11 +1,11 @@
 # Archive proofreading handover
 
-Last updated: 2026-12-02
+Last updated: 2026-12-24
 
 ## Latest archive checkpoint — December 2, 2026
 
 - Archive-wide editorial consistency pass: the annual files and editorial documents were checked for the established transliteration and naming rules. Visible text now uses -y rather than -yi, except **Kryvyi Rih** and the acronym **FYI**. References to the Ukrainian president use **Z**. URLs were left unchanged.
-- Sentence-level proofreading is recorded as complete for 2019–2025 and through Day 1738 in 2026. This consistency pass does not constitute an independent factual or source-link audit.
+- Sentence-level proofreading is complete for 2019–2025 and for all published entries in `2026.md` through December 24, 2026 (latest entry: Day 1765). Days 1–1738 were not re-proofread in this session; the new entries after the November 27 checkpoint were reviewed and corrected. This does not constitute an independent factual or source-link audit.
 
 - Day 1738, “The doors are closing” (`2026-11-27`) was proofread on December 2, 2026. Corrections were limited to grammar, punctuation, consistency and clarity; the author's voice, argument, factual claims, links and media embeds were preserved. No independent fact-check or source-link audit was performed.
 - The entry's structural checks remain: 272 dated entries and 272 H2 post headings; Day 1737 immediately precedes Day 1738; the entry is at EOF; final newline is present.
@@ -21,6 +21,17 @@ Last updated: 2026-12-02
 - Annual Markdown normalization is complete for all eight files, `2019.md`–`2026.md`. The cross-file audit recorded 1,502 entries before this append, each with a matching heading and chronological date order. The new 2026 entry brings the total to 1,503.
 - The annual-file structural QC is complete. A separate legacy footnote-anchor/link-integrity investigation remains unresolved; do not make a global footnote rewrite until the GitHub rendering convention is established.
 - Repository root contains ten Markdown files: the eight annual archives, `thestory.md`, and this `PROOFREADING_STATUS.md`.
+
+
+
+## 2026 completion checkpoint — December 24, 2026
+
+- Sentence-level proofreading is complete for all published entries in `2026.md` through the latest entry, Day 1765 (“The stories we tell”), dated December 24, 2026. The previously completed material through Day 1738 was not repeated.
+- The December 24 pass covered the entries dated November 30–December 24 (Day 1741 onward, including the published “ish” entries). Corrections were limited to clear grammar, punctuation, idiom, redundancy and one apparent photo-date typo. The author's voice, arguments, quotations, factual claims, links and image embeds were preserved.
+- Corrections include: a photo caption year corrected from 2027 to 2026; a missing comma after an introductory clause; a faulty “working visit” preposition; clarification of a pronoun referring to a percentage; “hundreds of hundreds” to “hundreds upon hundreds”; removal of a redundant “in Ukraine”; and small date/ledger phrasing fixes.
+- One item remains for author confirmation: the photo caption in Day 1762 (“No one asked”, December 21) credits a photograph to December 31, 2026, a future date relative to the post. It was deliberately left unchanged rather than guessed at.
+- The separate factual/source-link integrity audit remains outstanding. Do not describe it as completed by this proofreading pass.
+- Commit: `1d94872673a357b2ee8d3a1747699d6de0da6793` — Finish proofreading 2026 entries through December 24.
 
 ## Historical handover (superseded)
 
