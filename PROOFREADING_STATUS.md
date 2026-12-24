@@ -134,3 +134,11 @@ Last updated: 2026-11-27
 - This is an inventory checkpoint only. No 2024 links or images have been modified or verified in this pass; the external link audit and image status checks remain outstanding.
 
 - For resumption: the eight remaining 2023 legacy-host occurrences are on lines 62, 86, 111, 769, 847, 1665, 1671, 2534, 4916 and 5682 (ten occurrences across eight distinct URLs; repeated logo/avatar embeds account for the extra occurrences). The four 2024 legacy-host occurrences are on lines 2007, 3344, 5455, 9601 and 11743 (five occurrences across four distinct URLs).
+
+## Link/image audit continuation — December 24, 2026
+
+- Attempted to resume all ten outstanding modern-host image checks (eight distinct objects referenced by `2023.md`, plus two additional objects referenced by `2024.md`). Lytical still reports its 50-check daily quota exhausted. A direct runtime HEAD request also failed at DNS resolution, so it provides no evidence about object availability. No image URLs were changed.
+- Ran a balanced-parenthesis Markdown destination scan on the current `2023.md` and `2024.md`. Both files have zero unclosed Markdown link destinations and zero destinations containing embedded newlines.
+- Corrected parser-based inventory (the earlier initial inventory above used a less reliable extraction method and its link/image split and distinct counts should not be relied on): `2023.md` has 817 ordinary link occurrences (724 distinct destinations) and 697 image embeds (695 distinct image URLs); `2024.md` has 1,204 ordinary link occurrences (1,045 distinct destinations) and 979 image embeds (975 distinct image URLs).
+- Legacy-host image inventory remains: eight distinct URLs in `2023.md` (ten embed occurrences) and four distinct URLs in `2024.md` (five embed occurrences). Two of the 2024 URLs are also present in 2023; two are additional. All remain unchanged pending reliable checks.
+- This structural scan does not establish that external links or image objects resolve. Full link and image status verification remains outstanding.
