@@ -142,3 +142,9 @@ Last updated: 2026-11-27
 - Corrected parser-based inventory (the earlier initial inventory above used a less reliable extraction method and its link/image split and distinct counts should not be relied on): `2023.md` has 817 ordinary link occurrences (724 distinct destinations) and 697 image embeds (695 distinct image URLs); `2024.md` has 1,204 ordinary link occurrences (1,045 distinct destinations) and 979 image embeds (975 distinct image URLs).
 - Legacy-host image inventory remains: eight distinct URLs in `2023.md` (ten embed occurrences) and four distinct URLs in `2024.md` (five embed occurrences). Two of the 2024 URLs are also present in 2023; two are additional. All remain unchanged pending reliable checks.
 - This structural scan does not establish that external links or image objects resolve. Full link and image status verification remains outstanding.
+
+## Scope decision — December 24, 2026
+
+- The user has explicitly said not to spend further time on legacy image URLs or external link destinations. Stop the legacy-image migration checks and external destination verification; do not resume them unless the user asks.
+- The remaining integrity-audit items are intentionally left unresolved/deferred. Do not present them as verified or broken.
+- The useful Markdown structural checks already completed for `2023.md` and `2024.md` remain recorded above. No further work is required on the legacy image URLs or external destinations under the current scope.
