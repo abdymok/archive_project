@@ -33,6 +33,14 @@ Last updated: 2026-12-24
 - The separate factual/source-link integrity audit remains outstanding. Do not describe it as completed by this proofreading pass.
 - Commit: `1d94872673a357b2ee8d3a1747699d6de0da6793` — Finish proofreading 2026 entries through December 24.
 
+## 2025 proofreading checkpoint — December 24, 2026
+
+- Re-read the current `2025.md` end to end and corrected 46 clear grammatical, spelling, punctuation, usage and Markdown errors. The author's voice and argument were preserved; no broad stylistic rewrite was made.
+- Verified the resulting file has 280 Day headings and 280 matching ISO date lines, from Day 1044 / January 2, 2025 through Day 1406 / December 30, 2025. The file ends with a newline.
+- Commit: `4538423fd799ad3a951532b57bb21c74f911b021` — Proofread 2025 entries and correct grammar and editorial errors.
+- Current `2025.md` content SHA: `2083ed8388a93e84bc28d468a1e559f3a7d67ea5`.
+- This was a sentence-level proofreading pass, not an independent factual, quotation, source-link or image-integrity audit. The unresolved items already listed under the 2025 handover remain for author/source review; the archive-wide link/image audit is still outstanding.
+
 ## Historical handover (superseded)
 
 Previous handover notes retained for history.
