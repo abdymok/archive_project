@@ -2,6 +2,16 @@
 
 Last updated: 2026-12-24
 
+## 2023 link and image integrity audit — initial checkpoint
+
+- Audited the Markdown structure of `2023.md`: 822 ordinary link occurrences (728 distinct destinations) and 686 image embeds (684 distinct image URLs).
+- Found two Wikipedia destinations containing unbalanced literal parentheses in their Markdown URLs. Percent-encoded the opening parentheses without changing the destinations. Commit: `ee2ae9ec36a7b36084031ba1783367aee1d3233a`.
+- Twelve distinct image URLs use the older `bucketeer-…s3.amazonaws.com` host. All twelve returned HTTP 403 in direct status checks. Treat these as inaccessible pending confirmation, not conclusively deleted; do not replace them without recovering the original assets or a verified alternative.
+- The other 672 distinct image URLs use `substack-post-media.s3.amazonaws.com`; spot checks returned HTTP 200. The remaining image URLs have not yet been individually checked.
+- A small sample of external links was checked. The 67th Mechanized Brigade, Orange Revolution and Prosecutor’s Office Day Wikipedia targets resolve. A Reuters target returned 401 and a Washington Post target timed out; these are access/checker limitations, not proof of broken links.
+- This is an initial, partial integrity audit, not a full verification of all 728 link destinations or 684 image URLs. No factual claims, quotations or image content were changed.
+
+
 ## Latest archive checkpoint — December 24, 2026
 
 - Archive-wide editorial consistency pass: the annual files and editorial documents were checked for the established transliteration and naming rules. Visible text now uses -y rather than -yi, except **Kryvyi Rih** and the acronym **FYI**. References to the Ukrainian president use **Z**. URLs were left unchanged.
